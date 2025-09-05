@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(mv:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(lsof:*)",
+      "Bash(PORT=3001 npm run dev)",
+      "Bash(npx next dev:*)",
+      "Bash(rm:*)",
+      "Bash(touch:*)",
+      "Bash(npx tsx:*)",
+      "Bash(timeout:*)",
+      "Bash(npm run process-corpuses:*)",
+      "Bash(vercel:*)",
+      "Bash(npm run sync-corpuses:*)",
+      "Bash(PORT=3002 npm run dev)",
+      "Bash(railway --version)",
+      "Bash(railway login:*)",
+      "Bash(PORT=3003 npm run dev)",
+      "Bash(git add:*)",
+      "Bash(npm run generate-corpus:*)",
+      "Bash(npm run generate-test-corpus:*)",
+      "Bash(npm run train-global-corpus:*)",
+      "Bash(git push:*)",
+      "Bash(env)"
+    ],
+    "deny": []
+  }
+}
